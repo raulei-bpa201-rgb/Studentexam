@@ -1,0 +1,14 @@
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\bin\Debug\net8.0\6noyabr.exe
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\bin\Debug\net8.0\6noyabr.deps.json
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\bin\Debug\net8.0\6noyabr.runtimeconfig.json
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\bin\Debug\net8.0\6noyabr.dll
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\bin\Debug\net8.0\6noyabr.pdb
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\6noyabr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\6noyabr.AssemblyInfoInputs.cache
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\6noyabr.AssemblyInfo.cs
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\6noyabr.csproj.CoreCompileInputs.cache
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\6noyabr.dll
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\refint\6noyabr.dll
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\6noyabr.pdb
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\6noyabr.genruntimeconfig.cache
+C:\Users\II Novbe\source\repos\6noyabr\6noyabr\obj\Debug\net8.0\ref\6noyabr.dll
